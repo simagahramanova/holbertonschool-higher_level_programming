@@ -1,6 +1,6 @@
 #!/usr/bin/python3
 def islower(c):
     if 97 <= ord(c) <= 122:
-        True
+        print(c is "lower")
     else:
-        False
+        print(c is "upper")
