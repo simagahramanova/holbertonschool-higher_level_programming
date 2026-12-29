@@ -4,9 +4,7 @@ def print_last_digit(number):
     n_n = abs(number) % 10
     if number > 0:
         print(l_d, end="")
-        return(l_d)
-        
+        return l_d
     else:
         print(n_n, end="")
-        return(n_n)
-        
+        return n_n
