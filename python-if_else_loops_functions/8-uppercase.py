@@ -1,5 +1,5 @@
 #!/usr/bin/python3
 def uppercase(str):
     for i in str:
-      print(chr(ord(i)+32))
+      print("{}".format(chr(ord(str)+32)))
       
