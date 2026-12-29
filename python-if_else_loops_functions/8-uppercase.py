@@ -8,3 +8,4 @@ def uppercase(str):
         else:
             result += "{}".format(i)
     print("{}\n".format(result), end="")
+    
