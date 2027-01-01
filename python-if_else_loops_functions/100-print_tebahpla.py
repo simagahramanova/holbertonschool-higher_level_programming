@@ -1,7 +1,9 @@
 #!/usr/bin/python3
 string=""
-for i in range (65, 90):
-  string+=chr(i)
-  string+=chr(i + 33)
+for i in range (90, 64, -1):
+    if i % 2=0:
+        string+=chr(i)
+    else:
+        string+=chr(i+1)
 print("{}".format(string))
   
