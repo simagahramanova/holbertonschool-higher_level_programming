@@ -5,5 +5,5 @@ for i in range (90, 64, -1):
         string+=chr(i+32)
     else:
         string+=chr(i)
-print("{}".format(string))
+print("{}".format(string),end="")
   
