@@ -1,4 +1,4 @@
-#!/usr/bin/pytho,
+#!/usr/bin/python
 for i in range (65, 90):
   string1="" + chr(i)
   string1+=chr(i + 32)
